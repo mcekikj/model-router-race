@@ -1,0 +1,4 @@
+# Runtime for the measurement harness. Python 3.11 or newer.
+openai>=1.75.0
+python-dotenv>=1.0.0
+azure-identity>=1.19.0

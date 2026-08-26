@@ -94,7 +94,7 @@ az deployment group create -g rg-model-router -f infra.bicep -p alertEmail=you@e
 
 # 3. Configure and freeze the workload
 cp .env.example .env      # fill in the endpoint; the key is optional, Entra ID works
-pip install openai python-dotenv azure-identity
+pip install -r requirements.txt
 python workload.py
 
 # 4. The race
@@ -150,6 +150,7 @@ score.py           The referee. Mechanical grading against the golden set
 build_pricing.py   Retail price capture, stamped, with the matched meter names
 costs.py           Cost per task, cached-token share, latency percentiles
 aggregate.py       Mean and range across runs, and the noise floor
+requirements.txt   Three packages; Python 3.11 or newer
 results/           Stamped outputs from all three runs, plus the invoice reconciliation
 ```
 

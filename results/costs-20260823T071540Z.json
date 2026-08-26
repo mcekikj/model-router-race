@@ -18,6 +18,8 @@
   "contenders": {
     "pinned-nano": {
       "tasks": 60,
+      "cost_inference_usd": 0.006,
+      "cost_router_fee_usd": 0.0,
       "cost_total_usd": 0.006,
       "cost_per_task_usd": 0.0001,
       "cost_per_band_usd": {
@@ -34,6 +36,8 @@
     },
     "pinned-frontier": {
       "tasks": 60,
+      "cost_inference_usd": 0.2401,
+      "cost_router_fee_usd": 0.0,
       "cost_total_usd": 0.2401,
       "cost_per_task_usd": 0.004,
       "cost_per_band_usd": {
@@ -50,6 +54,8 @@
     },
     "hand-mix": {
       "tasks": 60,
+      "cost_inference_usd": 0.105,
+      "cost_router_fee_usd": 0.0,
       "cost_total_usd": 0.105,
       "cost_per_task_usd": 0.00175,
       "cost_per_band_usd": {
@@ -66,8 +72,10 @@
     },
     "router-cost": {
       "tasks": 60,
-      "cost_total_usd": 0.0242,
-      "cost_per_task_usd": 0.0004,
+      "cost_inference_usd": 0.0242,
+      "cost_router_fee_usd": 0.001414,
+      "cost_total_usd": 0.0256,
+      "cost_per_task_usd": 0.00043,
       "cost_per_band_usd": {
         "extraction": 0.0053,
         "policy": 0.0142,
@@ -82,8 +90,10 @@
     },
     "router-balanced": {
       "tasks": 60,
-      "cost_total_usd": 0.0258,
-      "cost_per_task_usd": 0.00043,
+      "cost_inference_usd": 0.0258,
+      "cost_router_fee_usd": 0.001414,
+      "cost_total_usd": 0.0272,
+      "cost_per_task_usd": 0.00045,
       "cost_per_band_usd": {
         "extraction": 0.0112,
         "policy": 0.0026,
@@ -98,8 +108,10 @@
     },
     "router-quality": {
       "tasks": 60,
-      "cost_total_usd": 0.1422,
-      "cost_per_task_usd": 0.00237,
+      "cost_inference_usd": 0.1422,
+      "cost_router_fee_usd": 0.001414,
+      "cost_total_usd": 0.1436,
+      "cost_per_task_usd": 0.00239,
       "cost_per_band_usd": {
         "extraction": 0.0301,
         "policy": 0.0715,

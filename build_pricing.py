@@ -25,7 +25,7 @@ EXCLUDE = ("Batch", "PP", "pp", "cd", "Cd", "Wr", "LongCo", "DataZone", "Regiona
 
 # Families whose standard global meters are absent from the retail API listing
 # (only priority-processing meters remain). Prices from the published pricing page;
-# flagged in the output and cross-checked against the settled invoice (M34 window).
+# flagged in the output and cross-checked against the settled invoice.
 DOCUMENTED_FALLBACK = {
     "gpt-5-mini": {"input_per_1M": 0.25, "output_per_1M": 2.00,
                    "meters": ["documented list price - standard Gl meters absent "
