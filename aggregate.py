@@ -90,8 +90,10 @@ if __name__ == "__main__":
     if len(paths) < 2:
         sys.exit("give at least two runs files")
     workload = load_workload()
-    pricing = json.loads(
-        (Path(__file__).parent / "results" / "pricing-2026-08-23.json").read_text())
+    pricing_files = sorted((Path(__file__).parent / "results").glob("pricing-*.json"))
+    if not pricing_files:
+        sys.exit("no results/pricing-*.json - run build_pricing.py first")
+    pricing = json.loads(pricing_files[-1].read_text())
 
     runs = [analyse_run(p, workload, pricing) for p in paths]
 
