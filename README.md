@@ -10,8 +10,11 @@ choosing per request instead of per design review. So I put the two against each
 the same workload, on the same day, with a golden set as referee - and kept every receipt.
 
 This repository is that race. Six contenders, sixty prompts, run three times over -
-one thousand and eighty requests, no failures - with every number reconciled against the
+one thousand and eighty requests, no failures - with every number checked against the
 settled Azure invoice.
+
+The write-up is [My Routing Table Is Now a Baseline](https://ai.gopubby.com/my-routing-table-is-now-a-baseline-measuring-microsoft-foundrys-model-router-three-times-with-e7fcb28633d6),
+published in AI Advances. Everything below is what produced the numbers in it.
 
 ## What the race found
 
@@ -186,6 +189,14 @@ I would not trust a repository that only told me what worked, so here is where t
 - **The pool was OpenAI-only.** Claude models route only if you deploy them yourself, and
   I did not, so the cross-provider billing path is described rather than measured.
 - **This is a measurement harness, not a product.** No security review beyond its author.
+
+## The article
+
+[My Routing Table Is Now a Baseline - Measuring Microsoft Foundry's Model Router, Three
+Times, With Receipts](https://ai.gopubby.com/my-routing-table-is-now-a-baseline-measuring-microsoft-foundrys-model-router-three-times-with-e7fcb28633d6),
+published in AI Advances. It walks the whole race - what the router chose, what it cost,
+where routing cuts, and the one line on the invoice I still cannot explain. Every number
+in it comes from the scripts here.
 
 ## Licence
 
