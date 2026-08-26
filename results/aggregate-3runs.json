@@ -1,0 +1,321 @@
+{
+  "runs": [
+    "runs-20260823T071540Z.jsonl",
+    "runs-20260826T083053Z.jsonl",
+    "runs-20260826T085657Z.jsonl"
+  ],
+  "n_runs": 3,
+  "contenders": {
+    "pinned-nano": {
+      "score": {
+        "mean": 0.7704,
+        "min": 0.7556,
+        "max": 0.7833,
+        "range": 0.0277
+      },
+      "cost_per_task": {
+        "mean": 0.0001,
+        "min": 0.0001,
+        "max": 0.0001,
+        "range": 0.0
+      },
+      "p50": {
+        "mean": 3.88,
+        "min": 3.52,
+        "max": 4.36,
+        "range": 0.84
+      },
+      "p95": {
+        "mean": 5.0367,
+        "min": 4.72,
+        "max": 5.2,
+        "range": 0.48
+      },
+      "bands": {
+        "extraction": {
+          "mean": 0.6722,
+          "min": 0.6667,
+          "max": 0.6833,
+          "range": 0.0166
+        },
+        "policy": {
+          "mean": 0.7,
+          "min": 0.7,
+          "max": 0.7,
+          "range": 0.0
+        },
+        "adjudication": {
+          "mean": 0.9389,
+          "min": 0.8833,
+          "max": 0.9833,
+          "range": 0.1
+        }
+      },
+      "per_run_scores": [
+        0.7833,
+        0.7722,
+        0.7556
+      ]
+    },
+    "pinned-frontier": {
+      "score": {
+        "mean": 0.8121,
+        "min": 0.8056,
+        "max": 0.8167,
+        "range": 0.0111
+      },
+      "cost_per_task": {
+        "mean": 0.0041,
+        "min": 0.004,
+        "max": 0.0041,
+        "range": 0.0001
+      },
+      "p50": {
+        "mean": 3.34,
+        "min": 3.09,
+        "max": 3.6,
+        "range": 0.51
+      },
+      "p95": {
+        "mean": 5.6267,
+        "min": 5.24,
+        "max": 6.26,
+        "range": 1.02
+      },
+      "bands": {
+        "extraction": {
+          "mean": 0.7278,
+          "min": 0.7167,
+          "max": 0.7333,
+          "range": 0.0166
+        },
+        "policy": {
+          "mean": 0.775,
+          "min": 0.75,
+          "max": 0.8,
+          "range": 0.05
+        },
+        "adjudication": {
+          "mean": 0.9333,
+          "min": 0.9333,
+          "max": 0.9333,
+          "range": 0.0
+        }
+      },
+      "per_run_scores": [
+        0.8139,
+        0.8167,
+        0.8056
+      ]
+    },
+    "hand-mix": {
+      "score": {
+        "mean": 0.787,
+        "min": 0.775,
+        "max": 0.7972,
+        "range": 0.0222
+      },
+      "cost_per_task": {
+        "mean": 0.0017,
+        "min": 0.0017,
+        "max": 0.0018,
+        "range": 0.0001
+      },
+      "p50": {
+        "mean": 1.7267,
+        "min": 1.59,
+        "max": 1.84,
+        "range": 0.25
+      },
+      "p95": {
+        "mean": 3.07,
+        "min": 2.85,
+        "max": 3.36,
+        "range": 0.51
+      },
+      "bands": {
+        "extraction": {
+          "mean": 0.6778,
+          "min": 0.6667,
+          "max": 0.6833,
+          "range": 0.0166
+        },
+        "policy": {
+          "mean": 0.75,
+          "min": 0.725,
+          "max": 0.775,
+          "range": 0.05
+        },
+        "adjudication": {
+          "mean": 0.9333,
+          "min": 0.9333,
+          "max": 0.9333,
+          "range": 0.0
+        }
+      },
+      "per_run_scores": [
+        0.7972,
+        0.7889,
+        0.775
+      ]
+    },
+    "router-cost": {
+      "score": {
+        "mean": 0.8,
+        "min": 0.7944,
+        "max": 0.8083,
+        "range": 0.0139
+      },
+      "cost_per_task": {
+        "mean": 0.0004,
+        "min": 0.0004,
+        "max": 0.0005,
+        "range": 0.0
+      },
+      "p50": {
+        "mean": 2.6967,
+        "min": 1.92,
+        "max": 3.22,
+        "range": 1.3
+      },
+      "p95": {
+        "mean": 7.25,
+        "min": 5.1,
+        "max": 9.96,
+        "range": 4.86
+      },
+      "bands": {
+        "extraction": {
+          "mean": 0.7,
+          "min": 0.6833,
+          "max": 0.7167,
+          "range": 0.0334
+        },
+        "policy": {
+          "mean": 0.7667,
+          "min": 0.75,
+          "max": 0.775,
+          "range": 0.025
+        },
+        "adjudication": {
+          "mean": 0.9333,
+          "min": 0.9333,
+          "max": 0.9333,
+          "range": 0.0
+        }
+      },
+      "per_run_scores": [
+        0.7972,
+        0.7944,
+        0.8083
+      ]
+    },
+    "router-balanced": {
+      "score": {
+        "mean": 0.7787,
+        "min": 0.775,
+        "max": 0.7833,
+        "range": 0.0083
+      },
+      "cost_per_task": {
+        "mean": 0.0004,
+        "min": 0.0004,
+        "max": 0.0005,
+        "range": 0.0
+      },
+      "p50": {
+        "mean": 1.7233,
+        "min": 1.68,
+        "max": 1.76,
+        "range": 0.08
+      },
+      "p95": {
+        "mean": 3.4633,
+        "min": 3.32,
+        "max": 3.54,
+        "range": 0.22
+      },
+      "bands": {
+        "extraction": {
+          "mean": 0.6945,
+          "min": 0.6667,
+          "max": 0.7167,
+          "range": 0.05
+        },
+        "policy": {
+          "mean": 0.7083,
+          "min": 0.7,
+          "max": 0.725,
+          "range": 0.025
+        },
+        "adjudication": {
+          "mean": 0.9333,
+          "min": 0.9333,
+          "max": 0.9333,
+          "range": 0.0
+        }
+      },
+      "per_run_scores": [
+        0.775,
+        0.7833,
+        0.7778
+      ]
+    },
+    "router-quality": {
+      "score": {
+        "mean": 0.813,
+        "min": 0.8056,
+        "max": 0.8194,
+        "range": 0.0138
+      },
+      "cost_per_task": {
+        "mean": 0.0027,
+        "min": 0.0024,
+        "max": 0.0029,
+        "range": 0.0005
+      },
+      "p50": {
+        "mean": 2.29,
+        "min": 1.9,
+        "max": 2.67,
+        "range": 0.77
+      },
+      "p95": {
+        "mean": 3.7767,
+        "min": 2.86,
+        "max": 4.34,
+        "range": 1.48
+      },
+      "bands": {
+        "extraction": {
+          "mean": 0.7167,
+          "min": 0.7167,
+          "max": 0.7167,
+          "range": 0.0
+        },
+        "policy": {
+          "mean": 0.7667,
+          "min": 0.75,
+          "max": 0.775,
+          "range": 0.025
+        },
+        "adjudication": {
+          "mean": 0.9556,
+          "min": 0.95,
+          "max": 0.9667,
+          "range": 0.0167
+        }
+      },
+      "per_run_scores": [
+        0.8194,
+        0.8139,
+        0.8056
+      ]
+    }
+  },
+  "noise_floor": {
+    "widest_single_contender_score_range": 0.0277,
+    "contender": "pinned-nano",
+    "reading": "between-contender score differences smaller than this are not resolvable by this instrument"
+  }
+}
