@@ -1,0 +1,19 @@
+# Never commit credentials
+.env
+.env.*
+!.env.example
+
+# Local runs land here before they are curated into results/
+results/runs-*.jsonl.tmp
+scratch/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store

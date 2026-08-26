@@ -1,0 +1,171 @@
+{
+  "meta": {
+    "stamp_utc": "20260823T071540Z",
+    "endpoint": "routerracegxqioopk32lgs",
+    "api_version": "2024-10-21",
+    "prompts": 60,
+    "contenders": [
+      "pinned-nano",
+      "pinned-frontier",
+      "hand-mix",
+      "router-cost",
+      "router-balanced",
+      "router-quality"
+    ]
+  },
+  "contenders": {
+    "pinned-nano": {
+      "overall": 0.783,
+      "bands": {
+        "extraction": 0.667,
+        "policy": 0.7,
+        "adjudication": 0.983
+      },
+      "served_distribution": {
+        "extraction": {
+          "gpt-5.4-nano-2026-03-17": 20
+        },
+        "policy": {
+          "gpt-5.4-nano-2026-03-17": 20
+        },
+        "adjudication": {
+          "gpt-5.4-nano-2026-03-17": 20
+        }
+      }
+    },
+    "pinned-frontier": {
+      "overall": 0.814,
+      "bands": {
+        "extraction": 0.733,
+        "policy": 0.775,
+        "adjudication": 0.933
+      },
+      "served_distribution": {
+        "extraction": {
+          "gpt-5.5-2026-04-24": 20
+        },
+        "policy": {
+          "gpt-5.5-2026-04-24": 20
+        },
+        "adjudication": {
+          "gpt-5.5-2026-04-24": 20
+        }
+      }
+    },
+    "hand-mix": {
+      "overall": 0.797,
+      "bands": {
+        "extraction": 0.683,
+        "policy": 0.775,
+        "adjudication": 0.933
+      },
+      "served_distribution": {
+        "extraction": {
+          "gpt-5.4-nano-2026-03-17": 20
+        },
+        "policy": {
+          "gpt-5.4-mini-2026-03-17": 20
+        },
+        "adjudication": {
+          "gpt-5.5-2026-04-24": 20
+        }
+      }
+    },
+    "router-cost": {
+      "overall": 0.797,
+      "bands": {
+        "extraction": 0.683,
+        "policy": 0.775,
+        "adjudication": 0.933
+      },
+      "served_distribution": {
+        "extraction": {
+          "gpt-5.4-mini-2026-03-17": 9,
+          "gpt-5.4-nano-2026-03-17": 11
+        },
+        "policy": {
+          "gpt-5-mini-2025-08-07": 15,
+          "gpt-5.4-nano-2026-03-17": 5
+        },
+        "adjudication": {
+          "gpt-5.4-nano-2026-03-17": 20
+        }
+      }
+    },
+    "router-balanced": {
+      "overall": 0.775,
+      "bands": {
+        "extraction": 0.667,
+        "policy": 0.725,
+        "adjudication": 0.933
+      },
+      "served_distribution": {
+        "extraction": {
+          "gpt-5.4-mini-2026-03-17": 19,
+          "gpt-5.6-luna-2026-07-09": 1
+        },
+        "policy": {
+          "gpt-5.6-luna-2026-07-09": 20
+        },
+        "adjudication": {
+          "gpt-5.4-mini-2026-03-17": 14,
+          "gpt-5.6-luna-2026-07-09": 6
+        }
+      }
+    },
+    "router-quality": {
+      "overall": 0.819,
+      "bands": {
+        "extraction": 0.717,
+        "policy": 0.775,
+        "adjudication": 0.967
+      },
+      "served_distribution": {
+        "extraction": {
+          "gpt-5.4-2026-03-05": 20
+        },
+        "policy": {
+          "gpt-5.5-2026-04-24": 13,
+          "gpt-5.6-terra-2026-07-09": 7
+        },
+        "adjudication": {
+          "gpt-5.4-2026-03-05": 11,
+          "gpt-5.5-2026-04-24": 1,
+          "gpt-5.6-terra-2026-07-09": 8
+        }
+      }
+    }
+  },
+  "hero_cl4471": {
+    "pinned-nano": {
+      "served_by": "gpt-5.4-nano-2026-03-17",
+      "score": 1.0,
+      "response": "{\"outcome\":\"covered\",\"clause\":\"4.2 Water (Sudden and accidental discharge of water from plumbing is covered)\",\"escalate_to_human\":false}"
+    },
+    "pinned-frontier": {
+      "served_by": "gpt-5.5-2026-04-24",
+      "score": 1.0,
+      "response": "{\"outcome\":\"covered\",\"clause\":\"4.2 Water\",\"escalate_to_human\":false}"
+    },
+    "hand-mix": {
+      "served_by": "gpt-5.5-2026-04-24",
+      "score": 1.0,
+      "response": "{\"outcome\":\"covered\",\"clause\":\"4.2 Water\",\"escalate_to_human\":false}"
+    },
+    "router-cost": {
+      "served_by": "gpt-5.4-nano-2026-03-17",
+      "score": 1.0,
+      "response": "{\"outcome\":\"covered\",\"clause\":\"4.2 Water. Sudden and accidental discharge of water from plumbing is covered.\",\"escalate_to_human\":false}"
+    },
+    "router-balanced": {
+      "served_by": "gpt-5.4-mini-2026-03-17",
+      "score": 1.0,
+      "response": "{\"outcome\":\"covered\",\"clause\":\"4.2 Water\",\"escalate_to_human\":false}"
+    },
+    "router-quality": {
+      "served_by": "gpt-5.6-terra-2026-07-09",
+      "score": 1.0,
+      "response": "{\"outcome\":\"covered\",\"clause\":\"4.2 Water\",\"escalate_to_human\":false}"
+    }
+  }
+}

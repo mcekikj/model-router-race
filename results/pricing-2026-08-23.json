@@ -1,0 +1,67 @@
+{
+  "source": "prices.azure.com retail API",
+  "region": "swedencentral",
+  "sku": "GlobalStandard",
+  "unit": "per 1M tokens",
+  "retrieved_utc": "2026-08-23",
+  "note": "shortest standard Gl meter per family; ShortCo tier where tiered",
+  "models": {
+    "gpt-5-mini": {
+      "input_per_1M": 0.25,
+      "output_per_1M": 2.0,
+      "meters": [
+        "documented list price - standard Gl meters absent from retail API on capture date"
+      ],
+      "fallback": true
+    },
+    "gpt-5.4": {
+      "input_per_1M": 2.5,
+      "output_per_1M": 15.0,
+      "meters": [
+        "5.4 inp Gl 1M Tokens",
+        "5.4 opt Gl 1M Tokens"
+      ]
+    },
+    "gpt-5.4-mini": {
+      "input_per_1M": 0.75,
+      "output_per_1M": 4.5,
+      "meters": [
+        "5.4 mini Inp Gl 1M Tokens",
+        "5.4 mini Opt Gl 1M Tokens"
+      ]
+    },
+    "gpt-5.4-nano": {
+      "input_per_1M": 0.2,
+      "output_per_1M": 1.25,
+      "meters": [
+        "5.4 nano Inp Gl 1M Tokens",
+        "5.4 nano Opt Gl 1M Tokens"
+      ]
+    },
+    "gpt-5.5": {
+      "input_per_1M": 5.0,
+      "output_per_1M": 30.0,
+      "meters": [
+        "5.5 ShortCo inp Gl 1M Tokens",
+        "5.5 ShortCo opt Gl 1M Tokens"
+      ]
+    },
+    "gpt-5.6-luna": {
+      "input_per_1M": 0.2,
+      "output_per_1M": 1.2,
+      "meters": [
+        "5.6 luna ShortCo Inp Std Gl 1M Tokens",
+        "5.6 luna ShortCo Opt Std Gl 1M Tokens"
+      ]
+    },
+    "gpt-5.6-terra": {
+      "input_per_1M": 2.0,
+      "output_per_1M": 12.0,
+      "meters": [
+        "5.6 terra ShortCo Inp Std Gl 1M Tokens",
+        "5.6 terra ShortCo Opt Std Gl 1M Tokens"
+      ]
+    }
+  },
+  "unmatched": []
+}

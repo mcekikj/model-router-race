@@ -1,0 +1,65 @@
+{
+  "source": "Azure Cost Management query API",
+  "campaign_run_utc": "2026-08-23T07:15:40Z (Sunday)",
+  "settlement_window": "24-72h per Microsoft; closed 2026-08-26T07:15:40Z",
+  "checks": [
+    {
+      "at": "T+~0h  2026-08-23",
+      "scope": "rg",
+      "type": "Actual",
+      "result": "no rows"
+    },
+    {
+      "at": "T+25h  2026-08-24",
+      "scope": "rg",
+      "type": "Actual",
+      "result": "7 meters, 0.355318"
+    },
+    {
+      "at": "T+49.5h 2026-08-25",
+      "scope": "rg + subscription",
+      "type": "Actual",
+      "result": "identical, routed meters absent everywhere"
+    },
+    {
+      "at": "T+72.9h 2026-08-26",
+      "scope": "rg",
+      "type": "Actual",
+      "result": "identical, 0.355318"
+    },
+    {
+      "at": "T+72.9h 2026-08-26",
+      "scope": "subscription",
+      "type": "Amortized (23-26 Aug)",
+      "result": "identical, routed meters absent"
+    }
+  ],
+  "verdict": "routed-model inference never billed within (or after) the documented window",
+  "eliminated": [
+    "wrong cost type (Actual and Amortized both checked)",
+    "wrong scope (resource group and subscription both checked)",
+    "folded into underlying model meters (router-cost sent 36 requests to gpt-5.4-nano yet settled nano 0.007167 < pinned-only calc 0.007200)"
+  ],
+  "NOT_concluded": "that routing is free - /bin/zsh.14/1M input < nano input price; would be arbitrage. Inference bills somewhere unobserved.",
+  "service_attribution_invoice_verified": {
+    "Foundry Models": 6,
+    "Foundry Tools": [
+      "Model Routers GL 1M Tokens"
+    ]
+  },
+  "router_meter": {
+    "name": "Model Routers GL 1M Tokens",
+    "rate_per_1M": 0.14,
+    "billed_on": "input tokens only",
+    "settled": 0.004244,
+    "calculated": 0.004241,
+    "input_tokens": 30291,
+    "agreement_pct": 0.07
+  },
+  "static_reconciliation": {
+    "settled": 0.351074,
+    "calculated": 0.3511,
+    "delta_pct": -0.01
+  },
+  "ledger_total_settled": 0.355318
+}

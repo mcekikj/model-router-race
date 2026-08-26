@@ -1,0 +1,74 @@
+{
+  "eTag": null,
+  "id": "subscriptions/<subscription-id-redacted>/resourcegroups/rg-model-router/providers/Microsoft.CostManagement/query/<subscription-id-redacted>",
+  "location": null,
+  "name": "<subscription-id-redacted>",
+  "properties": {
+    "columns": [
+      {
+        "name": "Cost",
+        "type": "Number"
+      },
+      {
+        "name": "ServiceName",
+        "type": "String"
+      },
+      {
+        "name": "Meter",
+        "type": "String"
+      },
+      {
+        "name": "Currency",
+        "type": "String"
+      }
+    ],
+    "nextLink": null,
+    "rows": [
+      [
+        0.0026055,
+        "Foundry Models",
+        "5.4 mini Inp Gl 1M Tokens",
+        "USD"
+      ],
+      [
+        0.006921,
+        "Foundry Models",
+        "5.4 mini Opt Gl 1M Tokens",
+        "USD"
+      ],
+      [
+        0.002397,
+        "Foundry Models",
+        "5.4 nano Inp Gl 1M Tokens",
+        "USD"
+      ],
+      [
+        0.00477,
+        "Foundry Models",
+        "5.4 nano Opt Gl 1M Tokens",
+        "USD"
+      ],
+      [
+        0.07428,
+        "Foundry Models",
+        "5.5 ShortCo inp Gl 1M Tokens",
+        "USD"
+      ],
+      [
+        0.2601,
+        "Foundry Models",
+        "5.5 ShortCo opt Gl 1M Tokens",
+        "USD"
+      ],
+      [
+        0.0042441,
+        "Foundry Tools",
+        "Model Routers GL 1M Tokens",
+        "USD"
+      ]
+    ]
+  },
+  "sku": null,
+  "type": "Microsoft.CostManagement/query",
+  "_note": "Azure Cost Management response for rg-model-router, captured 2026-08-26 at T+72.9h after the campaign - past the documented 24-72h settlement window. Subscription identifiers redacted. Note what is present (Model Routers GL 1M Tokens, under service Foundry Tools) and what is absent (any meter for the models the router itself selected)."
+}

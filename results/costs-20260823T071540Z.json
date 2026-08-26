@@ -1,0 +1,116 @@
+{
+  "meta": {
+    "stamp_utc": "20260823T071540Z",
+    "endpoint": "routerracegxqioopk32lgs",
+    "api_version": "2024-10-21",
+    "prompts": 60,
+    "contenders": [
+      "pinned-nano",
+      "pinned-frontier",
+      "hand-mix",
+      "router-cost",
+      "router-balanced",
+      "router-quality"
+    ]
+  },
+  "pricing_file": "pricing-2026-08-23.json",
+  "pricing_captured": "2026-08-23",
+  "contenders": {
+    "pinned-nano": {
+      "tasks": 60,
+      "cost_total_usd": 0.006,
+      "cost_per_task_usd": 0.0001,
+      "cost_per_band_usd": {
+        "extraction": 0.0012,
+        "policy": 0.0027,
+        "adjudication": 0.0021
+      },
+      "unpriced_requests": 0,
+      "prompt_tokens": 10097,
+      "completion_tokens": 3152,
+      "cached_token_share": 0.0,
+      "latency_p50_s": 4.36,
+      "latency_p95_s": 4.72
+    },
+    "pinned-frontier": {
+      "tasks": 60,
+      "cost_total_usd": 0.2401,
+      "cost_per_task_usd": 0.004,
+      "cost_per_band_usd": {
+        "extraction": 0.0531,
+        "policy": 0.0961,
+        "adjudication": 0.0908
+      },
+      "unpriced_requests": 0,
+      "prompt_tokens": 10097,
+      "completion_tokens": 6320,
+      "cached_token_share": 0.0,
+      "latency_p50_s": 3.6,
+      "latency_p95_s": 5.24
+    },
+    "hand-mix": {
+      "tasks": 60,
+      "cost_total_usd": 0.105,
+      "cost_per_task_usd": 0.00175,
+      "cost_per_band_usd": {
+        "extraction": 0.0012,
+        "policy": 0.0095,
+        "adjudication": 0.0943
+      },
+      "unpriced_requests": 0,
+      "prompt_tokens": 10097,
+      "completion_tokens": 4520,
+      "cached_token_share": 0.0,
+      "latency_p50_s": 1.59,
+      "latency_p95_s": 2.85
+    },
+    "router-cost": {
+      "tasks": 60,
+      "cost_total_usd": 0.0242,
+      "cost_per_task_usd": 0.0004,
+      "cost_per_band_usd": {
+        "extraction": 0.0053,
+        "policy": 0.0142,
+        "adjudication": 0.0047
+      },
+      "unpriced_requests": 0,
+      "prompt_tokens": 10097,
+      "completion_tokens": 11139,
+      "cached_token_share": 0.0,
+      "latency_p50_s": 1.92,
+      "latency_p95_s": 5.1
+    },
+    "router-balanced": {
+      "tasks": 60,
+      "cost_total_usd": 0.0258,
+      "cost_per_task_usd": 0.00043,
+      "cost_per_band_usd": {
+        "extraction": 0.0112,
+        "policy": 0.0026,
+        "adjudication": 0.012
+      },
+      "unpriced_requests": 0,
+      "prompt_tokens": 10097,
+      "completion_tokens": 6311,
+      "cached_token_share": 0.0,
+      "latency_p50_s": 1.73,
+      "latency_p95_s": 3.54
+    },
+    "router-quality": {
+      "tasks": 60,
+      "cost_total_usd": 0.1422,
+      "cost_per_task_usd": 0.00237,
+      "cost_per_band_usd": {
+        "extraction": 0.0301,
+        "policy": 0.0715,
+        "adjudication": 0.0405
+      },
+      "unpriced_requests": 0,
+      "prompt_tokens": 10097,
+      "completion_tokens": 5698,
+      "cached_token_share": 0.0,
+      "latency_p50_s": 1.9,
+      "latency_p95_s": 2.86
+    }
+  }
+}
