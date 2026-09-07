@@ -198,6 +198,13 @@ published in AI Advances. It walks the whole race - what the router chose, what 
 where routing cuts, and the one line on the invoice I still cannot explain. Every number
 in it comes from the scripts here.
 
+The series continues in
+[I Gave the Router My Agent, and It Stopped Routing](https://medium.com/@cekikjmiodrag/i-gave-the-router-my-agent-and-it-stopped-routing-measuring-microsoft-foundrys-model-router-per-17f116b4bb7c),
+which measures the same router inside a tool-calling agent loop - per turn, per task,
+per invoice - and reproduces that unexplained invoice line at roughly thirty times the
+token volume, on fully settled windows. Its harness and traces are in
+[model-router-agents](https://github.com/mcekikj/model-router-agents).
+
 ## Licence
 
 MIT. Use it, fork it, argue with it. If you run the race on your own traffic and your
